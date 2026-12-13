@@ -1,16 +1,31 @@
-## Hi there 👋
+# Viana
 
-<!--
-**viashrafi/viashrafi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/viashrafi)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:fpourashrafi@gmail.com)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👋 About Me
+
+Computer Engineering graduate with an interest in Artificial Intelligence, Machine Learning, and Computer Vision.
+
+Currently developing my skills through practical projects and research-oriented work, with a focus on applying machine learning to real-world problems.
+
+
+### Academic Background
+
+**B.Sc. in Computer Engineering (Software)**
+
+Areas of academic interest:
+- Artificial Intelligence
+- Machine Learning & Deep Learning
+- Computer Vision
+- Software Development
+
+
+### Connect
+
+📧 Email: [fpourashrafi@gmail.com](mailto:fpourashrafi@gmail.com)
+
+
+*Building knowledge through research, experimentation, and continuous learning.*
